@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T09:49:43.502185+00:00",
+  "generated_at": "2026-12-04T20:16:35.211101+00:00",
   "files": [
     "10play_all.m3u",
     "10play_au.m3u",
@@ -353,6 +353,6 @@
     "xumo_all.m3u",
     "zeasn_all.m3u"
   ],
-  "channel_count": 60596,
-  "errors_count": 2
+  "channel_count": 51727,
+  "errors_count": 53
 }
