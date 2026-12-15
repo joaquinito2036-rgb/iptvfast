@@ -1,8 +1,10 @@
 #EXTM3U x-tvg-url="all.xml.gz"
 #EXTINF:-1 tvg-id="4c19e00d406796c4" tvg-name="3 Palavrinhas" group-title="movieark" platform="movieark" country="br",3 Palavrinhas
 https://ffalconnow.api.leiniao.com/media-channel-api/ffalconLive/v1/66debf48589f562ad2cdb877/bunnycontent_main.m3u8
-#EXTINF:-1 tvg-id="c9a02204c0074c85" tvg-name="Acelerados" group-title="movieark" platform="movieark" country="br",Acelerados
-https://ssai-ads.api.leiniao.com/global-adinsertion-api/hls/live/v2/15e0929cac2745c59c7a6bc1455a8ab2/playlist.m3u8
+#EXTINF:-1 tvg-id="8fccfb6d1cac4d2a" tvg-name="Acelerados" group-title="movieark" platform="movieark" country="br",Acelerados
+https://ssai2-ads.api.leiniao.com/global-adinsertion-api/hls/live/v2/06b1198365084b17b9220e3a4ddc5f11/playlist.m3u8
+#EXTINF:-1 tvg-id="b56b2a09ce2ee525" tvg-name="Adicionado Kwai" group-title="movieark" platform="movieark" country="br",Adicionado Kwai
+https://ssai2-ads.api.leiniao.com/global-adinsertion-api/hls/live/v2/8bde4229168445ac901ead9a37fcc117/playlist.m3u8
 #EXTINF:-1 tvg-id="7a7c886aa0dce1c1" tvg-name="Adoro Cinema" group-title="movieark" platform="movieark" country="br",Adoro Cinema
 https://1e876365f9bb431e8eb8e87808b6f245.mediatailor.us-east-1.amazonaws.com/v1/master/28cabd810dcffe6911c4fb534c3616fcb64e6894/Adoro_Cinema/index.m3u8
 #EXTINF:-1 tvg-id="ac441a600d6743cb" tvg-name="Adrenalina Pura TV" group-title="movieark" platform="movieark" country="br",Adrenalina Pura TV
@@ -29,8 +31,8 @@ https://94e96a7d.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/VENMLW
 https://ssai-ads.api.leiniao.com/global-adinsertion-api/hls/live/v2/8887808ea3454f8ab4a529620ad0c3c2/playlist.m3u8
 #EXTINF:-1 tvg-id="10df709b4d0d9b37" tvg-name="Booh!" group-title="movieark" platform="movieark" country="br",Booh!
 https://ssai2-ads.api.leiniao.com/global-adinsertion-api/hls/live/v2/ae48d90078af4f5e960904810501e546/playlist.m3u8
-#EXTINF:-1 tvg-id="3df9b6932a568116" tvg-name="BR IN TV" group-title="movieark" platform="movieark" country="br",BR IN TV
-https://ssai-ads.api.leiniao.com/global-adinsertion-api/hls/live/v2/0b954aa903624b3a8fb185f45e94819c/playlist.m3u8
+#EXTINF:-1 tvg-id="cec54e97e262744c" tvg-name="BR IN TV" group-title="movieark" platform="movieark" country="br",BR IN TV
+https://ssai2-ads.api.leiniao.com/global-adinsertion-api/hls/live/v2/8a2baad7fe6d477da96c2d160185f86f/playlist.m3u8
 #EXTINF:-1 tvg-id="790c1d25a4f14a6c" tvg-name="Canal do Artesanato" group-title="movieark" platform="movieark" country="br",Canal do Artesanato
 https://ssai-ads.api.leiniao.com/global-adinsertion-api/hls/live/v2/c62194ee6e7b4e3cbd58821fdc99df6c/playlist.m3u8
 #EXTINF:-1 tvg-id="1ad2876220497e9a" tvg-name="Canal Goat!" group-title="movieark" platform="movieark" country="br",Canal Goat!
@@ -127,8 +129,8 @@ https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg01074-fueltv-fueltvbr-tcl/playlist.
 https://ssai2-ads.api.leiniao.com/global-adinsertion-api/hls/live/v2/0b78b33e42744cf69addf997b9cd4d2e/playlist.m3u8
 #EXTINF:-1 tvg-id="102068c4161f8ae1" tvg-name="GLORY Kickboxing" group-title="movieark" platform="movieark" country="br",GLORY Kickboxing
 https://87e5452b.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/VENMLWJyX0dsb3J5S2lja2JveGluZ19ITFM/playlist.m3u8
-#EXTINF:-1 tvg-id="9c74fcc5e419e76c" tvg-name="GPTV" group-title="movieark" platform="movieark" country="br",GPTV
-https://amg26329-amg26329c1-amgplt0019.playout.now3.amagi.tv/playlist/amg26329-amg26329c1-amgplt0019/playlist.m3u8
+#EXTINF:-1 tvg-id="e2eccfb4b63e7e90" tvg-name="GPTV" group-title="movieark" platform="movieark" country="br",GPTV
+https://ssai2-ads.api.leiniao.com/global-adinsertion-api/hls/live/v2/f9013dd0c45e4de4b1ec4401dca8324c/playlist.m3u8
 #EXTINF:-1 tvg-id="f7c4ad8fa6857ab8" tvg-name="Grjngo" group-title="movieark" platform="movieark" country="br",Grjngo
 https://d185afac7321401888ff3bb2fae7ccfc.mediatailor.us-east-1.amazonaws.com/v1/master/04fd913bb278d8775298c26fdca9d9841f37601f/TCL-br_GrjngoFilmesDeFaroeste/playlist.m3u8?ads.wurl_channel=1220&ads.wurl_name=GrjngoFilmesDeFaroeste&ads.coppa=0&ads.device_id={{DID}}&ads.dnt={{DNT}}&ads.us_privacy={{UsPrivacy}}&ads.gdpr={{Gdpr}}&ads.app_name={{appName}}&ads.app_bundle={{appPackage}}&ads.app_store_url={{AppStoreUrl}}&ads.ifa_type=%7BIFA_TYPE%7D&ads.custom=%7BCUSTOM%7D&ads.video_id=662b4f3e20e82808d84e0ae2&ads.consent={{GdprConsent}}
 #EXTINF:-1 tvg-id="c6a56eb1185ec332" tvg-name="Highway To Heaven" group-title="movieark" platform="movieark" country="br",Highway To Heaven
@@ -149,8 +151,8 @@ https://ffalconnow.api.leiniao.com/media-channel-api/ffalconLive/v1/691539230100
 https://ssai-ads.api.leiniao.com/global-adinsertion-api/hls/live/v2/f68ff6447c134b8e9cf8bed47083d48a/playlist.m3u8
 #EXTINF:-1 tvg-id="5d6da936de698e6c" tvg-name="Malhação Fast" group-title="movieark" platform="movieark" country="br",Malhação Fast
 https://ssai2-ads.api.leiniao.com/global-adinsertion-api/hls/live/v2/f46d6f4717bc41758662e8c6700c1d68/playlist.m3u8
-#EXTINF:-1 tvg-id="d91f9b43a4526485" tvg-name="Manual do Mundo" group-title="movieark" platform="movieark" country="br",Manual do Mundo
-https://ssai-ads.api.leiniao.com/global-adinsertion-api/hls/live/v2/cb18a3c3c72d4dd098bd37ee45124cfe/playlist.m3u8
+#EXTINF:-1 tvg-id="dc2f4d5e0912c818" tvg-name="Manual do Mundo" group-title="movieark" platform="movieark" country="br",Manual do Mundo
+https://ssai2-ads.api.leiniao.com/global-adinsertion-api/hls/live/v2/df2309affbb9400885dba423f9002113/playlist.m3u8
 #EXTINF:-1 tvg-id="9a3b9342d171a034" tvg-name="MasterChef Brasil" group-title="movieark" platform="movieark" country="br",MasterChef Brasil
 https://amg00627-banijay-amg00627c9-tcl-us-3379.playouts.now.amagi.tv/playlist/amg00627-banijayfast-masterchefbrazil-tclus/playlist.m3u8
 #EXTINF:-1 tvg-id="423a14d5618f1a18" tvg-name="Medo TV" group-title="movieark" platform="movieark" country="br",Medo TV
@@ -189,6 +191,8 @@ https://ssai2-ads.api.leiniao.com/global-adinsertion-api/hls/live/v2/12d72d1a2d1
 https://ssai2-ads.api.leiniao.com/global-adinsertion-api/hls/live/pipAd/f128243bea1c4b46b4cd29ceca92d2b7/playlist.m3u8
 #EXTINF:-1 tvg-id="526b6dcbcb7cc875" tvg-name="NSports" group-title="movieark" platform="movieark" country="br",NSports
 https://ssai2-ads.api.leiniao.com/global-adinsertion-api/hls/live/v2/e8f0afbd0dc24b80ac2737ef1d36210e/playlist.m3u8
+#EXTINF:-1 tvg-id="10e6345dbb28394e" tvg-name="O Show do Garfield" group-title="movieark" platform="movieark" country="br",O Show do Garfield
+https://ffalconnow.api.leiniao.com/media-channel-api/ffalconLive/v1/6b06840faba16f4fd41bc32d/bunnycontent_main.m3u8
 #EXTINF:-1 tvg-id="9f7d98f9b69a59cc" tvg-name="Olá, Mundo" group-title="movieark" platform="movieark" country="br",Olá, Mundo
 https://ffalconnow.api.leiniao.com/media-channel-api/ffalconLive/v1/69ba63ecdd8e6418eb54997f/bunnycontent_main.m3u8
 #EXTINF:-1 tvg-id="e1a9bea216d8211d" tvg-name="Os Arquivos do FBI" group-title="movieark" platform="movieark" country="br",Os Arquivos do FBI
@@ -325,8 +329,8 @@ https://ssai2-ads.api.leiniao.com/global-adinsertion-api/hls/live/v2/e0df8853124
 https://5223bd97b6294bf4832b46c5901c4f8e.mediatailor.us-east-1.amazonaws.com/v1/master/44f73ba4d03e9607dcd9bebdcb8494d86964f1d8/TCL-br_WedoTVAmorPeleSelvagem/playlist.m3u8
 #EXTINF:-1 tvg-id="bce712087191d2e7" tvg-name="Western Bound em Portugês" group-title="movieark" platform="movieark" country="br",Western Bound em Portugês
 https://ssai2-ads.api.leiniao.com/global-adinsertion-api/hls/live/v2/f5db557dc5ea4552bb723690a52f5aee/playlist.m3u8
-#EXTINF:-1 tvg-id="0d9611fd8c530b19" tvg-name="WhE Play" group-title="movieark" platform="movieark" country="br",WhE Play
-https://ssai-ads.api.leiniao.com/global-adinsertion-api/hls/live/v2/ac78411d160e42358ca8cb170222db2b/playlist.m3u8
+#EXTINF:-1 tvg-id="b59fc99ab48bd485" tvg-name="WhE Play+" group-title="movieark" platform="movieark" country="br",WhE Play+
+https://ssai2-ads.api.leiniao.com/global-adinsertion-api/hls/live/v2/84a345ae6e80499785a186a705b40792/playlist.m3u8
 #EXTINF:-1 tvg-id="530129000d280bd6" tvg-name="Woohoo Surf" group-title="movieark" platform="movieark" country="br",Woohoo Surf
 https://ssai-ads.api.leiniao.com/global-adinsertion-api/hls/live/v2/1edb59fc36da4004ba4452a3e00993b2/playlist.m3u8
 #EXTINF:-1 tvg-id="3abf8ffe4a2b1034" tvg-name="World Poker Tour Portuguese" group-title="movieark" platform="movieark" country="br",World Poker Tour Portuguese
